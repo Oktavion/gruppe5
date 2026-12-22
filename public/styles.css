@@ -30,3 +30,14 @@
 
   Everything you write here is yours to type, exactly like the classes are.
 */
+
+:root {
+  --ink: rgb(43 27 18);
+  --body: rgb(79 53 39);
+  --muted: rgb(105 83 70);
+  --cream: rgb(254 247 242);
+  --sand: rgb(221 199 187);
+  --white: rgb(255 255 255);
+  --gold: rgb(255 199 30);
+  --shadow: 0 5px 25px rgb(43 27 18 / 15%);
+}

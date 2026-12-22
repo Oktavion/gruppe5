@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Rename this. It is the first thing FR008 touches, and it is what shows
+         up in the browser tab and in the Google result. -->
+    <title>Find Your Dream Home</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&amp;display=swap">
+
+    <!-- Tailwind, straight from the CDN. No build step, no install, nothing to
+         run before the page works — open the file and it is styled. This line is
+         FR005, already done. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Your own stylesheet, for the few things utilities cannot say. It is also
+         what switches on the Tailwind IntelliSense extension — see styles.css. -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+     <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
+          <symbol id="i-search" viewBox="0 0 24 24">
+               <g fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round">
+                    <circle cx="10.6" cy="10.6" r="8.3" />
+                    <path d="m17 17 4.7 4.7" />
+               </g>
+          </symbol>
+          <symbol id="i-menu" viewBox="0 0 24 24">
+               <path d="M3 5h18M3 12h18M3 19h18" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+          </symbol>
+          <symbol id="i-close" viewBox="0 0 24 24">
+               <path d="m5 5 14 14m0-14L5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </symbol>
+          <symbol id="i-pin" viewBox="0 0 24 24">
+               <path fill-rule="evenodd"
+                    d="M12 1a9.3 9.3 0 0 0-9.3 9.3C2.7 15.5 12 23 12 23s9.3-7.5 9.3-12.7A9.3 9.3 0 0 0 12 1Zm0 6a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z" />
+          </symbol>
+          <symbol id="i-house" viewBox="0 0 24 24">
+               <path d="M1 10.6 10.9 2a1.7 1.7 0 0 1 2.2 0L23 10.6l-1.6 1.9L12 4.4l-9.4 8.1Z" />
+               <path d="m3.3 13.2 8.7-7.5 8.7 7.5v7.4a1.4 1.4 0 0 1-1.4 1.4h-5v-6h-4.6v6h-5a1.4 1.4 0 0 1-1.4-1.4Z" />
+          </symbol>
+          <symbol id="i-coins" viewBox="0 0 24 24">
+               <circle cx="10" cy="12" r="9.5" />
+               <path d="M16 2.7a9.5 9.5 0 0 1 0 18.6 11.2 11.2 0 0 0 0-18.6Z" />
+               <path d="M10 5.4v2m0 9.2v2m2.8-9.1C12 6.4 7 7.1 7 9.7c0 3.1 6 1.4 6 4.6 0 2.9-5.3 3.3-6.1.1" fill="none"
+                    stroke="var(--cream)" stroke-width="1.5" stroke-linecap="round" />
+          </symbol>
+          <symbol id="i-guidance" viewBox="0 0 24 24">
+               <path fill-rule="evenodd"
+                    d="M12 0a6.3 6.3 0 0 0-6.3 6.3C5.7 11 12 18 12 18s6.3-7 6.3-11.7A6.3 6.3 0 0 0 12 0Zm0 4a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 0 1 12 4Z" />
+               <path d="M6.5 16C-1 17.7 2 22.3 12 22.3s13-4.6 5.5-6.3" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" />
+          </symbol>
+          <symbol id="i-service" viewBox="0 0 24 24">
+               <circle cx="9.5" cy="6" r="4.6" />
+               <path
+                    d="M.8 20V17c0-3.1 5.2-4.9 8.7-4.9 2.3 0 4.6.5 6.2 1.3L10.3 19l-.2 1ZM12 23.8l.5-3.4 6.6-6.7 2.9 2.9-6.7 6.6Zm8.1-11.1 1-1a1 1 0 0 1 1.4 0l1.5 1.5a1 1 0 0 1 0 1.4l-1 1Z" />
+          </symbol>
+          <symbol id="i-process" viewBox="0 0 24 24">
+               <path fill-rule="evenodd"
+                    d="M2 5a2 2 0 0 1 2-2h4.5a3.54 3.54 0 0 1 7 0H20a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM12 2a1.4 1.4 0 1 0 0 2.8A1.4 1.4 0 0 0 12 2ZM6 8v2h12V8Zm0 5v2h9v-2Zm0 5v2h12v-2Z" />
+          </symbol>
+          <symbol id="i-support" viewBox="0 0 24 24">
+               <path
+                    d="M1 4h3.5l2 2H10L6.9 9.1a2.6 2.6 0 0 0 3.6 3.7l2-1.6 5.2 5.1a2 2 0 0 1-.1 2.8l-1.4 1.4a2.6 2.6 0 0 1-3.6 0L6 15H3a2 2 0 0 1-2-2Zm22 2v11h-3l-6.6-6.8a1.4 1.4 0 0 0-1.9-.1l-1.9 1.5a1.2 1.2 0 0 1-1.7-1.7L13 5a3.2 3.2 0 0 1 3.8-.5l2.4 1.5Z" />
+          </symbol>
+          <symbol id="i-bed" viewBox="0 0 24 24">
+               <path d="M2 19v-5q0-3 3-3h14q3 0 3 3v5ZM4 11V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5M3 19v2m18-2v2M7 11V8h4v3m2 0V8h4v3"
+                    fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+          </symbol>
+          <symbol id="i-area" viewBox="0 0 24 24">
+               <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+                    <ellipse cx="9.5" cy="7" rx="7.5" ry="4.2" />
+                    <ellipse cx="9.5" cy="7" rx="3" ry="1.5" />
+                    <path d="M2 7v9c0 3 3 5 8 5h12v-9h-5V7m0 5h-7m0 0v5m4-5v3m4-3v5M6 11v4" />
+               </g>
+          </symbol>
+          <symbol id="i-star" viewBox="0 0 24 24">
+               <path d="m12 1 3.4 7 7.8 1.1-5.6 5.5 1.3 7.8-6.9-3.7-6.9 3.7 1.3-7.8L.8 9.1 8.6 8Z" />
+          </symbol>
+          <symbol id="i-arrow" viewBox="0 0 24 24">
+               <path d="m8 3 9 9-9 9" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"
+                    stroke-linejoin="round" />
+          </symbol>
+          <symbol id="i-verified" viewBox="0 0 24 24">
+               <path d="m12 1 3 2.1 3.6-.1 1.2 3.4 3 2-1 3.6 1 3.6-3 2-1.2 3.4-3.6-.1-3 2.1-3-2.1-3.6.1-1.2-3.4-3-2 1-3.6-1-3.6 3-2L5.4 3l3.6.1ZM7.6 12l3 3L16 9"
+                    stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round" />
+          </symbol>
+          <symbol id="i-mail" viewBox="0 0 24 24">
+               <path
+                    d="M2 4h20a1 1 0 0 1 1 1v1l-11 7L1 6V5a1 1 0 0 1 1-1Zm-1 4 11 7 11-7v11a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1Z" />
+          </symbol>
+          <symbol id="i-instagram" viewBox="0 0 24 24">
+               <g stroke="currentColor" stroke-width="2.4" fill="none">
+                    <rect x="1.8" y="1.8" width="20.4" height="20.4" rx="5" />
+                    <circle cx="12" cy="12" r="4.6" />
+               </g>
+               <circle cx="18" cy="6" r="1.4" />
+          </symbol>
+          <symbol id="i-facebook" viewBox="0 0 24 24">
+               <rect x="1.8" y="1.8" width="20.4" height="20.4" rx="1" stroke="currentColor" stroke-width="2.1"
+                    fill="none" />
+               <path d="M11 22v-8H8.5v-3H11V9c0-2.3 1.4-4 4.3-4H18v3h-2c-1.4 0-1.7.4-1.7 1.5V11h3.5l-.5 3h-3v8Z" />
+          </symbol>
+          <symbol id="i-x" viewBox="0 0 24 24">
+               <rect x="1.5" y="1.5" width="21" height="21" rx="3" stroke="currentColor" stroke-width="1.7" fill="none" />
+               <path d="M6 5.5h3.7L18 18.4h-3.7Zm.2 13L11 13m2-2 4.7-5.6" fill="none" stroke="currentColor"
+                    stroke-width="1.3" />
+          </symbol>
+     </svg>
+     <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <!--
+      This file is yours to type.
+
+      The eight markers below are the tasks from README.md, in page order. They
+      carry the same ids your Issues and your PLAN.md use, so the brief, the
+      issue, this file and the conversation with the agent all use one set of
+      words: say "T5" and everyone already knows what you mean.
+
+      There is no scaffolding here on purpose. Which elements a section is made
+      of, and how they nest, is the exercise — a stub would have decided it for
+      you.
+
+      Mobile first: write the phone layout in plain utilities, then add the
+      breakpoint variants on top. Going the other way round is the single most
+      common way this project gets rewritten on day four.
+
+      Delete a marker once its section is real, or leave it as a comment.
+      Nothing reads them.
+    -->
+
+    <!-- T1 — Header and navigation.
+         How someone gets from the top of the page to everything below it. There
+         is an element that means "this is the site's navigation"; find it rather
+         than saying so in a class name. On a phone this has to survive without
+         JavaScript. -->
+
+    <!-- T2 — Hero and property search bar.
+         The first screenful: the headline, the line of promise under it, the
+         image, and the search controls. A page has one h1, and this is where it
+         goes. The search controls are real form elements even though nothing is
+         submitted anywhere yet — a label belongs to every one of them. -->
+
+    <!-- T3 — "We help you find" section, with the stats row.
+         An image beside a block of text, and three numbers with captions. Ask
+         what the numbers *are* before you decide which element holds them. This
+         is the first section where the phone and the desktop layouts genuinely
+         differ. -->
+
+    <!-- T4 — "Why choose us" feature cards.
+         Four cards, each an icon, a short heading and a sentence. They are a
+         set, and there is markup that says "these are a set". Watch your heading
+         levels: these sit under the section's own heading. -->
+
+    <!-- T5 — Popular residences: the property cards.
+         Three cards, each with a photo, a location, the beds-and-baths details
+         and a price. This is the section where the same markup repeats with
+         different content, so whatever you get right once you get right three
+         times — and whatever you get wrong, likewise. Every image needs alt
+         text that says something. -->
+
+    <!-- T6 — Testimonials.
+         Three quotes, each with a name and a face. There is an element for a
+         quotation and an element for saying who said it; using them is the
+         point of FR004. The carousel dots in the design can stay as plain
+         markup — nothing has to move. -->
+
+    <!-- T7 — Get-help call to action, with its form.
+         A heading, a line of copy, an input and a button. It is a form: it needs
+         a form element, a label the input is actually tied to, and an input type
+         that suits what is being typed. It does not need to send anywhere. -->
+
+    <!-- T8 — Footer.
+         The logo, the columns of links, whatever legal text you decide belongs.
+         Footers are where heading levels and list markup quietly go wrong,
+         because it looks like decoration and is not. -->
+  </body>
+</html>
