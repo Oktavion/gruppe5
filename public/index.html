@@ -377,13 +377,103 @@
                </div>
           </section>
 
-     </main>
-
     <!-- T6 — Testimonials.
          Three quotes, each with a name and a face. There is an element for a
          quotation and an element for saying who said it; using them is the
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
+
+     <section class="bg-(--cream) text-(--ink)">
+<div class="max-w-6xl mx-auto px-6 py-16">
+  <h2 class="text-3xl md:text-4xl font-bold text-center max-w-md mx-auto mb-12">
+    What People Say About Dwello
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <!-- TESTIMONIAL 1: SARAH NGUYEN -->
+    <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
+      <img
+        src="assets/bedroom.jpg"
+        alt="Bright bedroom with white and beige bedding, a dark wood nightstand, and warm lamp light"
+        class="w-full aspect-16/10 object-cover"
+        loading="lazy"
+      >
+
+      <figure class="p-6 flex flex-col flex-1">
+        <figcaption class="flex items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-3 min-w-0">
+            <img
+              src="assets/sarah.jpg"
+              alt="Portrait of Sarah Nguyen"
+              class="w-11 h-11 rounded-full object-cover shrink-0"
+              loading="lazy"
+            >
+            <div class="min-w-0">
+              <p class="font-bold text-base leading-tight text-(--ink)">Sarah Nguyen</p>
+              <p class="text-sm text-(--body) leading-tight mt-0.5">San Francisco</p>
+            </div>
+          </div>
+
+          <span class="inline-flex items-center gap-1 bg-(--white) px-2.5 py-1 rounded-md text-xs font-bold text-(--ink) shrink-0">
+            <svg class="icon w-3.5 h-3.5 fill-current text-(--gold)" aria-hidden="true">
+              <use href="#i-star"></use>
+            </svg>
+            <span class="sr-only">Rating: </span>5.0<span class="sr-only"> out of 5</span>
+          </span>
+        </figcaption>
+
+        <blockquote class="text-sm text-(--body) leading-relaxed">
+          <p>
+            Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
+          </p>
+        </blockquote>
+      </figure>
+    </article>
+
+    <!-- TESTIMONIAL 2: MICHAEL RODRIGUEZ -->
+    <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
+      <img
+        src="assets/living-room.jpg"
+        alt="Open-plan living and dining area with a dark wooden staircase, pendant lights, and warm interior tones"
+        class="w-full aspect-16/10 object-cover"
+        loading="lazy"
+      >
+
+      <figure class="p-6 flex flex-col flex-1">
+        <figcaption class="flex items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-3 min-w-0">
+            <img
+              src="assets/michael.jpg"
+              alt="Portrait of Michael Rodriguez"
+              class="w-11 h-11 rounded-full object-cover shrink-0"
+              loading="lazy"
+            >
+            <div class="min-w-0">
+              <p class="font-bold text-base leading-tight text-(--ink)">Michael Rodriguez</p>
+              <p class="text-sm text-(--body) leading-tight mt-0.5">San Diego</p>
+            </div>
+          </div>
+
+          <span class="inline-flex items-center gap-1 bg-(--white) px-2.5 py-1 rounded-md text-xs font-bold text-(--ink) shrink-0">
+            <svg class="icon w-3.5 h-3.5 fill-current text-(--gold)" aria-hidden="true">
+              <use href="#i-star"></use>
+            </svg>
+            <span class="sr-only">Rating: </span>4.5<span class="sr-only"> out of 5</span>
+          </span>
+        </figcaption>
+
+        <blockquote class="text-sm text-(--body) leading-relaxed">
+          <p>
+            I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded my expectations. I found my dream home quickly and smoothly. Highly recommended!
+          </p>
+        </blockquote>
+      </figure>
+    </article>
+
+
+
+     </main>
+
 
     <!-- T7 — Get-help call to action, with its form.
          A heading, a line of copy, an input and a button. It is a form: it needs
