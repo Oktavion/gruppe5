@@ -28,7 +28,7 @@
 
 </head>
 
-<body class="md:max-w-[80rem] md:mx-auto md:px-8 flex flex-col gap-16 px-2 font-[Montserrat]">
+<body class="flex flex-col gap-16 px-2 font-[Montserrat]">
      <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
           <symbol id="i-search" viewBox="0 0 24 24">
                <g fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round">
@@ -114,17 +114,14 @@
                     fill="none" />
                <path d="M11 22v-8H8.5v-3H11V9c0-2.3 1.4-4 4.3-4H18v3h-2c-1.4 0-1.7.4-1.7 1.5V11h3.5l-.5 3h-3v8Z" />
           </symbol>
+     
           <symbol id="i-x" viewBox="0 0 24 24">
                <rect x="1.5" y="1.5" width="21" height="21" rx="3" stroke="currentColor" stroke-width="1.7"
                     fill="none" />
                <path d="M6 5.5h3.7L18 18.4h-3.7Zm.2 13L11 13m2-2 4.7-5.6" fill="none" stroke="currentColor"
                     stroke-width="1.3" />
           </symbol>
-     </svg>
-     <svg class="icon" aria-hidden="true">
-          <use href="#i-search" />
-     </svg>
-    <!--
+     <!--
       This file is yours to type.
 
       The eight markers below are the tasks from README.md, in page order. They
@@ -144,24 +141,30 @@
       Nothing reads them.
     -->
 
-    <!-- T1 — Header and navigation.
+     <!-- T1 — Header and navigation.
          How someone gets from the top of the page to everything below it. There
          is an element that means "this is the site's navigation"; find it rather
          than saying so in a class name. On a phone this has to survive without
          JavaScript. -->
-     <header>
+         <div class="bg-(--cream)">
+         <div class="max-w-6xl mx-auto px-6"> 
+     <header> 
+     
           <nav class="flex flex-col md:flex md:flex-row md:justify-between md:items-center md:py-6">
                <div>
                     <img class="w-[50px] md:w-[100px]" src="assets/logo.png" alt="Dwello">
                </div>
-               <ul class="flex flex-col text-sm font-bold font-Montserrat gap-2px md:flex flex-row md:items-center md:gap-6">
+               <ul
+                    class="flex flex-col text-sm font-bold font-Montserrat gap-2px md:flex flex-row md:items-center md:gap-6">
                     <li> <a href="#Home">Home</a></li>
                     <li> <a href="#Service">Service</a></li>
                     <li> <a href="#Agents">Agents</a></li>
                     <li> <a href="#Contact">Contact</a></li>
                </ul>
                <div class="md:flex flex-row md:items-center md:gap-6">
-                    <button> <img src="assets/" alt=""> </button>
+                    <button> <svg class="icon" aria-hidden="true">
+          <use href="#i-search" />
+     </svg> </button>
                     <a href=""> <img src="assets/user.svg" alt="My account"></a>
                     <button
                          class="bg-(--body) text-(--white) text-[14px] font-semibold font-Montserrat hover:bg-(--ink) px-3 py-1 rounded-[4px]">
@@ -177,9 +180,10 @@
          goes. The search controls are real form elements even though nothing is
          submitted anywhere yet — a label belongs to every one of them. -->
      <section id="section-hero">
-          <div class="flex flex-col md:flex-row md:items-center"> 
+          <div class="flex flex-col md:flex-row md:items-center">
                <div class="flex flex-col gap-2 md:gap-4">
-                    <h1 class="text-[26px] font-bold font-Montserrat leading-[1.1] md:text-[65px]"> Find Your Dream Home </h1>
+                    <h1 class="text-[26px] font-bold font-Montserrat leading-[1.1] md:text-[65px]"> Find Your Dream Home
+                    </h1>
                     <p class=""> Explore our curated selection of exquisite properties meticulously tailored to
                          your unique
                          dream home vision </p>
@@ -190,11 +194,14 @@
                <div>
                     <img src="assets/hero.png" alt="Modern white house with large windows">
                </div>
-     </div>
-          <form class="flex flex-col px-2 py-4 bg-(--sand) gap-1 rounded-2xl md:mx-auto md:flex md:flex-row md:items-center md:justify-center md:items-center md:gap-4 md:py-8 md:px-6 md:max-w-[54rem]">
+          </div>
+          <form
+               class="flex flex-col px-2 py-4 bg-(--sand) gap-1 rounded-2xl md:mx-auto md:flex md:flex-row md:items-center md:justify-center md:items-center md:gap-4 md:py-10 md:px-6 md:max-w-[54rem]">
                <div class="md:flex-1">
                     <label class="sr-only" for="location">Location</label>
-                    <select class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"  id="type" id="location">
+                    <select
+                         class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"
+                         id="type" id="location">
                          <option value="" selected disabled hidden>Location</option>
                          <option> Hamburg </option>
                          <option> München </option>
@@ -203,7 +210,9 @@
                </div>
                <div class="md:flex-1">
                     <label class="sr-only" for="type">Type</label>
-                    <select class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"  id="type"> 
+                    <select
+                         class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"
+                         id="type">
                          <option value="" selected disabled hidden>Type</option>
                          <option> Eigentumswohnungen </option>
                          <option> Häuser kaufen </option>
@@ -211,18 +220,22 @@
                </div>
                <div class="md:flex-1">
                     <label class="sr-only" for="price-range">Price Range</label>
-                    <select class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"  id="type">  id="price-range">
+                    <select
+                         class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"
+                         id="type"> id="price-range">
                          <option value="" selected disabled hidden>Price Range</option>
                          <option> bis 250.000 € </option>
                          <option> 250.000 – 500.000 € </option>
                          <option> 500.000 – 1 Mio. € </option>
                     </select>
-     
+
                </div>
-                 <button
-                         class="w-full bg-(--body) text-(--white) text-[14px] font-semibold font-Montserrat hover:bg-(--ink) px-2 py-2 rounded-[4px] mt-2 md:w-auto">
-                         Submit</button>
+               <button
+                    class="w-full bg-(--body) text-(--white) text-[14px] font-semibold font-Montserrat hover:bg-(--ink) px-2 py-2 rounded-[4px] mt-2 md:w-auto">
+                    Submit</button>
           </form>
+       </div>
+       </div>
      </section>
 
      <!-- T3 — "We help you find" section, with the stats row.
@@ -230,19 +243,24 @@
          what the numbers *are* before you decide which element holds them. This
          is the first section where the phone and the desktop layouts genuinely
          differ. -->
-     <section class="flex flex-col gap-3 md:flex-row md:items-center">
-          <div>
-               <img class="rounded-lg" src="assets/about.png" alt="Modern two-story villa with a pool and garden at dusk">
+     <section class="flex flex-col gap-3 md:flex-row md:items-center md:gap-16 max-w-6xl mx-auto px-6">
+          <div class="md:flex-1">
+               <img class="rounded-lg" src="assets/about.png"
+                    alt="Modern two-story villa with a pool and garden at dusk">
           </div>
-          <div class="flex flex-col gap-3 ">
+          <div class="flex flex-col gap-3 md:flex-1 md:gap-6">
                <h2>We Help You To Find Your Dream Home</h2>
                <p>From cozy cottages to luxurious estates, our dedicated team guides you through every
                     step of the journey, ensuring your dream home becomes a reality</p>
-               <ul class="flex flex-col gap-4 text-(--body)">
-                    <li class="flex flex-col gap-1"> <strong class="text-4xl" >8K+</strong> <span class="text-[14px] font-medium" >Houses Available</span> </li>
-                    <li class="flex flex-col gap-1" > <strong class="text-4xl" >6K+</strong> <span class="text-[14px] font-medium" >Houses Sold</span> </li>
-                    <li class="flex flex-col gap-1" > <strong class="text-4xl" >2K+</strong> <span class="text-[14px] font-medium" >Trusted Agents</span> </li>
+               <ul class="flex flex-col gap-4 text-(--body) md:flex md:flex-row md:gap-8">
+                    <li class="flex flex-col gap-1"> <strong class="text-4xl">8K+</strong> <span
+                              class="text-[14px] font-medium">Houses Available</span> </li>
+                    <li class="flex flex-col gap-1"> <strong class="text-4xl">6K+</strong> <span
+                              class="text-[14px] font-medium">Houses Sold</span> </li>
+                    <li class="flex flex-col gap-1"> <strong class="text-4xl">2K+</strong> <span
+                              class="text-[14px] font-medium">Trusted Agents</span> </li>
                </ul>
+          </div>
           </div>
      </section>
 
@@ -484,6 +502,19 @@
                    point of FR004. The carousel dots in the design can stay as plain
                    markup — nothing has to move. -->
           
+          <!-- T5 — Popular residences: the property cards.
+         Three cards, each with a photo, a location, the beds-and-baths details
+         and a price. This is the section where the same markup repeats with
+         different content, so whatever you get right once you get right three
+         times — and whatever you get wrong, likewise. Every image needs alt
+         text that says something. -->
+
+          <!-- T6 — Testimonials.
+         Three quotes, each with a name and a face. There is an element for a
+         quotation and an element for saying who said it; using them is the
+         point of FR004. The carousel dots in the design can stay as plain
+         markup — nothing has to move. -->
+
           <section class="bg-(--cream) text-(--ink)">
                <div class="max-w-6xl mx-auto px-6 py-16">
                     <h2 class="text-3xl md:text-4xl font-bold text-center max-w-md mx-auto mb-12">
@@ -607,6 +638,21 @@
                </div>
           </section>
   
+
+
+
+     </main>
+
+
+     <!-- T7 — Get-help call to action, with its form.
+         A heading, a line of copy, an input and a button. It is a form: it needs
+         a form element, a label the input is actually tied to, and an input type
+         that suits what is being typed. It does not need to send anywhere. -->
+
+     <!-- T8 — Footer.
+         The logo, the columns of links, whatever legal text you decide belongs.
+         Footers are where heading levels and list markup quietly go wrong,
+         because it looks like decoration and is not. -->
      <style type="text/tailwindcss">
           @layer components {
   .btn {
@@ -619,7 +665,7 @@
   }
   
 h2 {
-    @apply text-[18px] font-bold leading-[1.1] text-(--body); 
+    @apply text-[18px] font-bold leading-[1.1] text-(--body) md:text-[38px] md:leading-[1.0]; 
 }
 }
      </style>
@@ -730,5 +776,6 @@ h2 {
     </div>
   </dialog>
 
+     </div>
 </body>
 </html>
