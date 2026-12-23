@@ -41,3 +41,8 @@
   --gold: rgb(255 199 30);
   --shadow: 0 5px 25px rgb(43 27 18 / 15%);
 }
+
+#section-hero {
+  color: var(--ink);
+  font: 500 1rem/1.35 Montserrat, Arial, sans-serif;
+}
