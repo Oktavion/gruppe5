@@ -117,84 +117,32 @@
                     stroke-width="1.3" />
           </symbol>
      </svg>
-     <svg class="icon" aria-hidden="true">
-          <use href="#i-search" />
-     </svg>
+     <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <!--
+      This file is yours to type.
 
-     <header>
-          <nav>
-               <div>
-                    <img src="assets/logo.png" alt="Dwello">
-               </div>
-               <ul>
-                    <li> <a href="#Home">Home</a></li>
-                    <li> <a href="#Service">Service</a></li>
-                    <li> <a href="#Agents">Agents</a></li>
-                    <li> <a href="#Contact">Contact</a></li>
-               </ul>
-               <div>
-                    <button> <img src="assets/" alt=""> </button>
-                    <a href=""> <img src="assets/user.svg" alt="My account"></a>
-                    <a href="">Sign up</a>
-               </div>
-          </nav>
-     </header>
-     <section class="hero-section">
-          <div class="hero">
-               <div>
-                    <h1> Find Your Dream Home </h1>
-                    <p> Explore our curated selection of exquisite properties meticulously tailored to your unique
-                         dream home vision </p>
-                    <a href="">Sign up</a>
-               </div>
-               <div>
-                    <img src="assets/hero.png" alt="Modern white house with large windows">
-               </div>
-          </div>
-          <form>
-               <div>
-                    <label for="location">Location</label>
-                    <select id="location">
-                         <option> Hamburg </option>
-                         <option> München </option>
-                         <option> Köln </option>
-                    </select>
-               </div>
-               <div>
-                    <label for="type">Type</label>
-                    <select id="type">
-                         <option> Eigentumswohnungen </option>
-                         <option> Häuser kaufen </option>
-                    </select>
-               </div>
-               <div>
-                    <label for="price-range">Price Range</label>
-                    <select id="price-range">
-                         <option> bis 250.000 € </option>
-                         <option> 250.000 – 500.000 € </option>
-                         <option> 500.000 – 1 Mio. € </option>
-                    </select>
-                    <button> Submit</button>
-               </div>
-          </form>
-     </section>
-     <section>
-          <div>
-               <img src="assets/about.png" alt="Modern two-story villa with a pool and garden at dusk">
-          </div>
-          <div>
-               <h2>We Help You To Find Your Dream Home</h2>
-               <p>From cozy cottages to luxurious estates, our dedicated team guides you through every
-                    step of the journey, ensuring your dream home becomes a reality</p>
-               <ul>
-                    <li> <strong>8K+</strong> <span>Houses Available</span> </li>
-                    <li> <strong>6K+</strong> <span>Houses Sold</span> </li>
-                    <li> <strong>2K+</strong> <span>Trusted Agents</span> </li>
-               </ul>
-          </div>
-     </section>
-   
+      The eight markers below are the tasks from README.md, in page order. They
+      carry the same ids your Issues and your PLAN.md use, so the brief, the
+      issue, this file and the conversation with the agent all use one set of
+      words: say "T5" and everyone already knows what you mean.
 
+      There is no scaffolding here on purpose. Which elements a section is made
+      of, and how they nest, is the exercise — a stub would have decided it for
+      you.
+
+      Mobile first: write the phone layout in plain utilities, then add the
+      breakpoint variants on top. Going the other way round is the single most
+      common way this project gets rewritten on day four.
+
+      Delete a marker once its section is real, or leave it as a comment.
+      Nothing reads them.
+    -->
+
+    <!-- T1 — Header and navigation.
+         How someone gets from the top of the page to everything below it. There
+         is an element that means "this is the site's navigation"; find it rather
+         than saying so in a class name. On a phone this has to survive without
+         JavaScript. -->
 
      <!-- T2 — Hero and property search bar.
          The first screenful: the headline, the line of promise under it, the
@@ -220,13 +168,14 @@
                <div class="text-center max-w-xl mx-auto mb-12">
                     <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Us</h2>
                     <p class="text-(--body) text-base">
-                         Elevating Your Home Buying Experience with Expertise, Integrity, and Unmatched Personalized Service
+                         Elevating Your Home Buying Experience with Expertise, Integrity, and Unmatched Personalized
+                         Service
                     </p>
                </div>
-          
+
                <!--  Set aus 4 Karten-->
                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          
+
                     <!-- Karte 1 -->
                     <li class="bg-(--sand) p-6 rounded-2xl [box-shadow:var(--shadow)] flex flex-col">
                          <div class="w-12 h-12 bg-(--cream) rounded-lg flex items-center justify-center mb-5 shrink-0">
@@ -239,7 +188,7 @@
                               Benefit from our team's seasoned expertise for a smooth buying experience
                          </p>
                     </li>
-          
+
                     <!-- Karte 2 -->
                     <li class="bg-(--sand) p-6 rounded-2xl [box-shadow:var(--shadow)] flex flex-col">
                          <div class="w-12 h-12 bg-(--cream) rounded-lg flex items-center justify-center mb-5 shrink-0">
@@ -252,7 +201,7 @@
                               Our services adapt to your unique needs, making your journey stress-free
                          </p>
                     </li>
-          
+
                     <!-- Karte 3 -->
                     <li class="bg-(--sand) p-6 rounded-2xl [box-shadow:var(--shadow)] flex flex-col">
                          <div class="w-12 h-12 bg-(--cream) rounded-lg flex items-center justify-center mb-5 shrink-0">
@@ -265,7 +214,7 @@
                               Stay informed with our clear and honest approach to buying your home
                          </p>
                     </li>
-          
+
                     <!-- Karte 4 -->
                     <li class="bg-(--sand) p-6 rounded-2xl [box-shadow:var(--shadow)] flex flex-col">
                          <div class="w-12 h-12 bg-(--cream) rounded-lg flex items-center justify-center mb-5 shrink-0">
@@ -280,27 +229,27 @@
                     </li>
                </ul>
           </section>
-          
-          
+
+
           <!-- T5 — Popular residences: the property cards.
                    Three cards, each with a photo, a location, the beds-and-baths details
                    and a price. This is the section where the same markup repeats with
                    different content, so whatever you get right once you get right three
                    times — and whatever you get wrong, likewise. Every image needs alt
                    text that says something. -->
-          
+
           <section class="max-w-6xl mx-auto px-6 py-16 text-(--ink)">
                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
                     Our Popular Residences
                </h2>
-          
+
                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- FRISCO -->
                     <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
                          <img src="assets/san-francisco.jpg"
                               alt="Modern two-story white house with large glass windows, warm interior lighting, and a swimming pool at dusk"
                               class="w-full aspect-4/3 object-cover" loading="lazy">
-          
+
                          <div class="p-6 flex flex-col flex-1">
                               <div class="flex items-center gap-2 mb-4">
                                    <svg class="icon w-5 h-5 fill-current text-(--ink) shrink-0" aria-hidden="true">
@@ -308,7 +257,7 @@
                                    </svg>
                                    <h3 class="text-lg font-bold text-left">San Francisco, California</h3>
                               </div>
-          
+
                               <ul class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-(--body) mb-6">
                                    <li class="flex items-center gap-2">
                                         <span
@@ -329,7 +278,7 @@
                                         <span>3,500 sq ft</span>
                                    </li>
                               </ul>
-          
+
                               <div class="mt-auto flex items-center justify-between gap-4">
                                    <a href="#signup" aria-label="Sign up for San Francisco, California"
                                         class="bg-(--ink) text-(--white) px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-(--body) transition-colors">
@@ -339,13 +288,13 @@
                               </div>
                          </div>
                     </article>
-          
+
                     <!-- BEVERLY HILLS -->
                     <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
                          <img src="assets/beverly-hills.jpg"
                               alt="Modern two-story white house with large glass windows, warm interior lighting, a lawn, and a swimming pool"
                               class="w-full aspect-4/3 object-cover" loading="lazy">
-          
+
                          <div class="p-6 flex flex-col flex-1">
                               <div class="flex items-center gap-2 mb-4">
                                    <svg class="icon w-5 h-5 fill-current text-(--ink) shrink-0" aria-hidden="true">
@@ -353,7 +302,7 @@
                                    </svg>
                                    <h3 class="text-lg font-bold text-left">Beverly Hills, California</h3>
                               </div>
-          
+
                               <ul class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-(--body) mb-6">
                                    <li class="flex items-center gap-2">
                                         <span
@@ -374,7 +323,7 @@
                                         <span>1,500 sq ft</span>
                                    </li>
                               </ul>
-          
+
                               <div class="mt-auto flex items-center justify-between gap-4">
                                    <a href="#signup" aria-label="Sign up for Beverly Hills, California"
                                         class="bg-(--ink) text-(--white) px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-(--body) transition-colors">
@@ -384,13 +333,13 @@
                               </div>
                          </div>
                     </article>
-          
+
                     <!-- PALO ALTO -->
                     <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
                          <img src="assets/palo-alto.jpg"
                               alt="Modern white multi-story house with wood-paneled overhangs, large glass windows, and a swimming pool surrounded by greenery"
                               class="w-full aspect-4/3 object-cover" loading="lazy">
-          
+
                          <div class="p-6 flex flex-col flex-1">
                               <div class="flex items-center gap-2 mb-4">
                                    <svg class="icon w-5 h-5 fill-current text-(--ink) shrink-0" aria-hidden="true">
@@ -398,7 +347,7 @@
                                    </svg>
                                    <h3 class="text-lg font-bold text-left">Palo Alto, California</h3>
                               </div>
-          
+
                               <ul class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-(--body) mb-6">
                                    <li class="flex items-center gap-2">
                                         <span
@@ -419,7 +368,7 @@
                                         <span>4,000 sq ft</span>
                                    </li>
                               </ul>
-          
+
                               <div class="mt-auto flex items-center justify-between gap-4">
                                    <a href="#signup" aria-label="Sign up for Palo Alto, California"
                                         class="bg-(--ink) text-(--white) px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-(--body) transition-colors">
@@ -438,204 +387,111 @@
          times — and whatever you get wrong, likewise. Every image needs alt
          text that says something. -->
 
-     <!-- T6 — Testimonials.
+    <!-- T6 — Testimonials.
          Three quotes, each with a name and a face. There is an element for a
          quotation and an element for saying who said it; using them is the
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
 
-     <section class="bg-(--cream) text-(--ink)">
-<div class="max-w-6xl mx-auto px-6 py-16">
-  <h2 class="text-3xl md:text-4xl font-bold text-center max-w-md mx-auto mb-12">
-    What People Say About Dwello
-  </h2>
+          <section class="bg-(--cream) text-(--ink)">
+               <div class="max-w-6xl mx-auto px-6 py-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center max-w-md mx-auto mb-12">
+                         What People Say About Dwello
+                    </h2>
 
-  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-    <!-- TESTIMONIAL 1: SARAH NGUYEN -->
-    <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
-      <img
-        src="assets/bedroom.jpg"
-        alt="Bright bedroom with white and beige bedding, a dark wood nightstand, and warm lamp light"
-        class="w-full aspect-16/10 object-cover"
-        loading="lazy"
-      >
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                         <!-- TESTIMONIAL 1: SARAH NGUYEN -->
+                         <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
+                              <img src="assets/bedroom.jpg"
+                                   alt="Bright bedroom with white and beige bedding, a dark wood nightstand, and warm lamp light"
+                                   class="w-full aspect-16/10 object-cover" loading="lazy">
 
-      <figure class="p-6 flex flex-col flex-1">
-        <figcaption class="flex items-center justify-between gap-3 mb-4">
-          <div class="flex items-center gap-3 min-w-0">
-            <img
-              src="assets/sarah.jpg"
-              alt="Portrait of Sarah Nguyen"
-              class="w-11 h-11 rounded-full object-cover shrink-0"
-              loading="lazy"
-            >
-            <div class="min-w-0">
-              <p class="font-bold text-base leading-tight text-(--ink)">Sarah Nguyen</p>
-              <p class="text-sm text-(--body) leading-tight mt-0.5">San Francisco</p>
-            </div>
-          </div>
+                              <figure class="p-6 flex flex-col flex-1">
+                                   <figcaption class="flex items-center justify-between gap-3 mb-4">
+                                        <div class="flex items-center gap-3 min-w-0">
+                                             <img src="assets/sarah.jpg" alt="Portrait of Sarah Nguyen"
+                                                  class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                                             <div class="min-w-0">
+                                                  <p class="font-bold text-base leading-tight text-(--ink)">Sarah Nguyen
+                                                  </p>
+                                                  <p class="text-sm text-(--body) leading-tight mt-0.5">San Francisco
+                                                  </p>
+                                             </div>
+                                        </div>
 
-          <span class="inline-flex items-center gap-1 bg-(--white) px-2.5 py-1 rounded-md text-xs font-bold text-(--ink) shrink-0">
-            <svg class="icon w-3.5 h-3.5 fill-current text-(--gold)" aria-hidden="true">
-              <use href="#i-star"></use>
-            </svg>
-            <span class="sr-only">Rating: </span>5.0<span class="sr-only"> out of 5</span>
-          </span>
-        </figcaption>
+                                        <span
+                                             class="inline-flex items-center gap-1 bg-(--white) px-2.5 py-1 rounded-md text-xs font-bold text-(--ink) shrink-0">
+                                             <svg class="icon w-3.5 h-3.5 fill-current text-(--gold)"
+                                                  aria-hidden="true">
+                                                  <use href="#i-star"></use>
+                                             </svg>
+                                             <span class="sr-only">Rating: </span>5.0<span class="sr-only"> out of
+                                                  5</span>
+                                        </span>
+                                   </figcaption>
 
-        <blockquote class="text-sm text-(--body) leading-relaxed">
-          <p>
-            Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
-          </p>
-        </blockquote>
-      </figure>
-    </article>
+                                   <blockquote class="text-sm text-(--body) leading-relaxed">
+                                        <p>
+                                             Dwello truly cares about their clients. They listened to my needs and
+                                             preferences and helped me find the perfect home in the Bay Area. Their
+                                             professionalism and attention to detail are unmatched.
+                                        </p>
+                                   </blockquote>
+                              </figure>
+                         </article>
 
-    <!-- TESTIMONIAL 2: MICHAEL RODRIGUEZ -->
-    <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
-      <img
-        src="assets/living-room.jpg"
-        alt="Open-plan living and dining area with a dark wooden staircase, pendant lights, and warm interior tones"
-        class="w-full aspect-16/10 object-cover"
-        loading="lazy"
-      >
+                         <!-- TESTIMONIAL 2: MICHAEL RODRIGUEZ -->
+                         <article class="bg-(--sand) rounded-2xl overflow-hidden shadow-(--shadow) flex flex-col">
+                              <img src="assets/living-room.jpg"
+                                   alt="Open-plan living and dining area with a dark wooden staircase, pendant lights, and warm interior tones"
+                                   class="w-full aspect-16/10 object-cover" loading="lazy">
 
-      <figure class="p-6 flex flex-col flex-1">
-        <figcaption class="flex items-center justify-between gap-3 mb-4">
-          <div class="flex items-center gap-3 min-w-0">
-            <img
-              src="assets/michael.jpg"
-              alt="Portrait of Michael Rodriguez"
-              class="w-11 h-11 rounded-full object-cover shrink-0"
-              loading="lazy"
-            >
-            <div class="min-w-0">
-              <p class="font-bold text-base leading-tight text-(--ink)">Michael Rodriguez</p>
-              <p class="text-sm text-(--body) leading-tight mt-0.5">San Diego</p>
-            </div>
-          </div>
+                              <figure class="p-6 flex flex-col flex-1">
+                                   <figcaption class="flex items-center justify-between gap-3 mb-4">
+                                        <div class="flex items-center gap-3 min-w-0">
+                                             <img src="assets/michael.jpg" alt="Portrait of Michael Rodriguez"
+                                                  class="w-11 h-11 rounded-full object-cover shrink-0" loading="lazy">
+                                             <div class="min-w-0">
+                                                  <p class="font-bold text-base leading-tight text-(--ink)">Michael
+                                                       Rodriguez</p>
+                                                  <p class="text-sm text-(--body) leading-tight mt-0.5">San Diego</p>
+                                             </div>
+                                        </div>
 
-          <span class="inline-flex items-center gap-1 bg-(--white) px-2.5 py-1 rounded-md text-xs font-bold text-(--ink) shrink-0">
-            <svg class="icon w-3.5 h-3.5 fill-current text-(--gold)" aria-hidden="true">
-              <use href="#i-star"></use>
-            </svg>
-            <span class="sr-only">Rating: </span>4.5<span class="sr-only"> out of 5</span>
-          </span>
-        </figcaption>
+                                        <span
+                                             class="inline-flex items-center gap-1 bg-(--white) px-2.5 py-1 rounded-md text-xs font-bold text-(--ink) shrink-0">
+                                             <svg class="icon w-3.5 h-3.5 fill-current text-(--gold)"
+                                                  aria-hidden="true">
+                                                  <use href="#i-star"></use>
+                                             </svg>
+                                             <span class="sr-only">Rating: </span>4.5<span class="sr-only"> out of
+                                                  5</span>
+                                        </span>
+                                   </figcaption>
 
-        <blockquote class="text-sm text-(--body) leading-relaxed">
-          <p>
-            I had a fantastic experience working with Dwello. Their expertise and personalized service exceeded my expectations. I found my dream home quickly and smoothly. Highly recommended!
-          </p>
-        </blockquote>
-      </figure>
-    </article>
+                                   <blockquote class="text-sm text-(--body) leading-relaxed">
+                                        <p>
+                                             I had a fantastic experience working with Dwello. Their expertise and
+                                             personalized service exceeded my expectations. I found my dream home
+                                             quickly and smoothly. Highly recommended!
+                                        </p>
+                                   </blockquote>
+                              </figure>
+                         </article>
 
 
-<!-- T7 — Get-help call to action, with its form.
-      A heading, a line of copy, an input and a button. It is a form: it needs
-      a form element, a label the input is actually tied to, and an input type
-      that suits what is being typed. It does not need to send anywhere. -->
-    <!-- Contact -->
-    <section class="shell section-gap contact text-center" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Do You Have Any Questions?<br>Get Help From Us</h2>
-      <div class="support-links flex flex-wrap justify-center gap-x-16 gap-y-3">
-        <button class="text-link" type="button" data-info="chat"><svg class="icon" aria-hidden="true"><use href="#i-verified"/></svg>Chat live with our support team</button>
-        <button class="text-link" type="button" data-info="faq"><svg class="icon" aria-hidden="true"><use href="#i-verified"/></svg>Browse our FAQ</button>
-      </div>
-      <form id="contact-form" class="mx-auto grid max-w-[42.5rem] gap-3 sm:grid-cols-[1fr_9.75rem] sm:gap-5">
-        <label class="control">
-          <span class="sr-only">Email address</span>
-          <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-          <input type="email" placeholder="Enter your email address..." autocomplete="email" required>
-        </label>
-        <button class="btn" type="submit">Submit</button>
-      </form>
-      <p class="mt-4 text-sm empty:hidden" id="contact-status" role="status"></p>
-    </section>
-  </main>
-  <!-- T8 — Footer.
-        The logo, the columns of links, whatever legal text you decide belongs.
-        Footers are where heading levels and list markup quietly go wrong,
-        because it looks like decoration and is not. -->
-  <footer>
-    <div class="shell footer-layout grid gap-10 lg:grid-cols-[1fr_2.4fr]">
-      <div>
-        <a href="#top" aria-label="Dwello home"><img src="assets/logo.png" width="93" height="29" alt="Dwello"></a>
-        <p class="mt-7 max-w-[14rem] font-semibold">Bringing you closer to your dream home, one click at a time.</p>
-      </div>
-      <nav class="grid grid-cols-2 gap-8 sm:grid-cols-4" aria-label="Footer">
-        <div>
-          <h2>About</h2>
-          <ul>
-            <li><a href="#agents">Our Story</a></li>
-            <li><button data-info="careers">Careers</button></li>
-            <li><a href="#agents">Our Team</a></li>
-            <li><a href="#services">Resources</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Support</h2>
-          <ul>
-            <li><button data-info="faq">FAQ</button></li>
-            <li><a href="#contact">Contact Us</a></li>
-            <li><button data-info="chat">Help Center</button></li>
-            <li><button data-info="terms">Terms of Service</button></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Find Us</h2>
-          <ul>
-            <li><button data-info="events">Events</button></li>
-            <li><a href="#residences">Locations</a></li>
-            <li><a href="#contact-form">Newsletter</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Our Social</h2>
-          <ul class="social">
-            <li><a href="https://www.instagram.com/"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a></li>
-            <li><a href="https://www.facebook.com/"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg>Facebook</a></li>
-            <li><a href="https://x.com/"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>Twitter (x)</a></li>
-          </ul>
-        </div>
-      </nav>
-    </div>
-  </footer>
 
-  <!-- Native dialogs provide focus containment and Escape handling. -->
-  <dialog id="property-dialog" aria-labelledby="property-title">
-    <button class="icon-button dismiss" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-    <div id="property-image" class="media"></div>
-    <div class="dialog-body">
-      <h2 id="property-title"></h2>
-      <p class="mt-3" id="property-summary"></p>
-      <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
-        <strong id="property-price"></strong>
-        <button class="btn" data-account>Sign up</button>
-      </div>
-    </div>
-  </dialog>
-  <dialog id="account-dialog" aria-labelledby="account-title">
-    <button class="icon-button dismiss" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-    <div class="dialog-body">
-      <h2 id="account-title">Sign up</h2>
-      <p class="mt-4" id="account-description"></p>
-      <form id="profile-form" class="mt-5 grid gap-4">
-        <label class="grid gap-2">First name
-          <input class="field" name="name" autocomplete="given-name" required maxlength="50" pattern=".*\S.*">
-        </label>
-        <button class="btn" type="submit">Create demo profile</button>
-      </form>
-      <button id="sign-out" class="mt-5 text-link underline" type="button" hidden>Delete demo profile</button>
-    </div>
-  </dialog>
-  <dialog id="info-dialog" aria-labelledby="info-title">
-    <button class="icon-button dismiss" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
-    <div class="dialog-body">
-      <h2 id="info-title"></h2>
-      <div class="mt-5 grid gap-4" id="info-content"></div>
-    </div>
-  </dialog>
-</body>
+     </main>
+
+
+    <!-- T7 — Get-help call to action, with its form.
+         A heading, a line of copy, an input and a button. It is a form: it needs
+         a form element, a label the input is actually tied to, and an input type
+         that suits what is being typed. It does not need to send anywhere. -->
+
+    <!-- T8 — Footer.
+         The logo, the columns of links, whatever legal text you decide belongs.
+         Footers are where heading levels and list markup quietly go wrong,
+         because it looks like decoration and is not. -->
+  </body>
 </html>
