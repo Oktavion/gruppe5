@@ -29,18 +29,17 @@
 
 @layer components {
   .btn {
-    @apply px-6 py-3 rounded-lg font-semibold;
+    @apply px-6 py-3 rounded-lg font-semibold ;
   }
 }
      @layer base {
   p {
     @apply text-[12px] text-(--body) font-bold leading-[1.5];
   }
-}
 h2 {
-     @apply text-[18px] font-bold leading-[1.1] text-(--body)
+    @apply text-[18px] font-bold leading-[1.1] text-(--body); 
 }
-
+}
 
  </style>
 </head>
@@ -156,7 +155,7 @@ h2 {
                <div>
                     <button> <img src="assets/" alt=""> </button>
                     <a href=""> <img src="assets/user.svg" alt="My account"></a>
-                    <a href="#Contact" class="btn">Sign up</a>
+                    <button class="btn"> Submit</button>
                </div>
           </nav>
      </header>
@@ -169,13 +168,13 @@ h2 {
                          <p class=""> Explore our curated selection of exquisite properties meticulously tailored to
                               your unique
                               dream home vision </p>
-                         <a href="">Sign up</a>
+                         <button class="btn"> Submit</button>
                     </div>
                     <div>
                          <img src="assets/hero.png" alt="Modern white house with large windows">
                     </div>
                </div>
-               <form>
+               <form class="b">
                     <div>
                          <label for="location">Location</label>
                          <select id="location">
@@ -198,7 +197,7 @@ h2 {
                               <option> 250.000 – 500.000 € </option>
                               <option> 500.000 – 1 Mio. € </option>
                          </select>
-                         <button> Submit</button>
+                         <button class="btn"> Submit</button>
                     </div>
                </form>
           </section>
