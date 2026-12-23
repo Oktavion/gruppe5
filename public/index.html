@@ -22,29 +22,14 @@
      <!-- Your own stylesheet, for the few things utilities cannot say. It is also
          what switches on the Tailwind IntelliSense extension — see styles.css. -->
      <link rel="stylesheet" href="styles.css" />
-     <style type="text/tailwindcss"> 
-     @theme {
-  --font-montserrat: "Montserrat", sans-serif;
-}
 
-@layer components {
-  .btn {
-    @apply px-6 py-3 rounded-lg font-semibold ;
-  }
-}
-     @layer base {
-  p {
-    @apply text-[12px] text-(--body) font-bold leading-[1.5];
-  }
-h2 {
-    @apply text-[18px] font-bold leading-[1.1] text-(--body); 
-}
-}
 
- </style>
+
+
+     </style>
 </head>
 
-<body class="px-2">
+<body class="md:max-w-[80rem] md:mx-auto md:px-8 flex flex-col gap-16 px-2 font-[Montserrat]">
      <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" focusable="false" width="0" height="0">
           <symbol id="i-search" viewBox="0 0 24 24">
                <g fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round">
@@ -140,83 +125,108 @@ h2 {
      <svg class="icon" aria-hidden="true">
           <use href="#i-search" />
      </svg>
-
+     <!-- T1 -->
      <header>
-          <nav>
+          <nav class="flex flex-col md:flex md:flex-row md:justify-between md:items-center md:py-6">
                <div>
-                    <img src="assets/logo.png" alt="Dwello">
+                    <img class="w-[50px] md:w-[100px]" src="assets/logo.png" alt="Dwello">
                </div>
-               <ul class="text-sm font-bold font-Montserrat">
+               <ul class="flex flex-col text-sm font-bold font-Montserrat gap-2px md:flex flex-row md:items-center md:gap-6">
                     <li> <a href="#Home">Home</a></li>
                     <li> <a href="#Service">Service</a></li>
                     <li> <a href="#Agents">Agents</a></li>
                     <li> <a href="#Contact">Contact</a></li>
                </ul>
-               <div>
+               <div class="md:flex flex-row md:items-center md:gap-6">
                     <button> <img src="assets/" alt=""> </button>
                     <a href=""> <img src="assets/user.svg" alt="My account"></a>
-                    <button class="btn"> Submit</button>
+                    <button
+                         class="bg-(--body) text-(--white) text-[14px] font-semibold font-Montserrat hover:bg-(--ink) px-3 py-1 rounded-[4px]">
+                         Submit</button>
                </div>
           </nav>
      </header>
 
+     <!-- T2 -->
+     <section id="section-hero">
+          <div class="flex flex-col md:flex-row md:items-center"> 
+               <div class="flex flex-col gap-2 md:gap-4">
+                    <h1 class="text-[26px] font-bold font-Montserrat leading-[1.1] md:text-[65px]"> Find Your Dream Home </h1>
+                    <p class=""> Explore our curated selection of exquisite properties meticulously tailored to
+                         your unique
+                         dream home vision </p>
+                    <button
+                         class="btn self-start bg-(--body) text-(--white) text-[14px] font-semibold font-Montserrat hover:bg-(--ink) px-2 py-2 rounded-[4px] mt-2 md:text-[16px] md:px-4 md:py-2">
+                         Submit</button>
+               </div>
+               <div>
+                    <img src="assets/hero.png" alt="Modern white house with large windows">
+               </div>
+     </div>
+          <form class="flex flex-col px-2 py-4 bg-(--sand) gap-1 rounded-2xl md:mx-auto md:flex md:flex-row md:items-center md:justify-center md:items-center md:gap-4 md:py-8 md:px-6 md:max-w-[54rem]">
+               <div class="md:flex-1">
+                    <label class="sr-only" for="location">Location</label>
+                    <select class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"  id="type" id="location">
+                         <option value="" selected disabled hidden>Location</option>
+                         <option> Hamburg </option>
+                         <option> München </option>
+                         <option> Köln </option>
+                    </select>
+               </div>
+               <div class="md:flex-1">
+                    <label class="sr-only" for="type">Type</label>
+                    <select class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"  id="type"> 
+                         <option value="" selected disabled hidden>Type</option>
+                         <option> Eigentumswohnungen </option>
+                         <option> Häuser kaufen </option>
+                    </select>
+               </div>
+               <div class="md:flex-1">
+                    <label class="sr-only" for="price-range">Price Range</label>
+                    <select class="w-full bg-(--cream) rounded-md px-2 py-2 text-(--body) text-[14px] font-semibold font-Montserrat"  id="type">  id="price-range">
+                         <option value="" selected disabled hidden>Price Range</option>
+                         <option> bis 250.000 € </option>
+                         <option> 250.000 – 500.000 € </option>
+                         <option> 500.000 – 1 Mio. € </option>
+                    </select>
+     
+               </div>
+                 <button
+                         class="w-full bg-(--body) text-(--white) text-[14px] font-semibold font-Montserrat hover:bg-(--ink) px-2 py-2 rounded-[4px] mt-2 md:w-auto">
+                         Submit</button>
+          </form>
+     </section>
+     <!-- T3 -->
+     <section class="flex flex-col gap-3 md:flex-row md:items-center">
+          <div>
+               <img class="rounded-lg" src="assets/about.png" alt="Modern two-story villa with a pool and garden at dusk">
+          </div>
+          <div class="flex flex-col gap-3 ">
+               <h2>We Help You To Find Your Dream Home</h2>
+               <p>From cozy cottages to luxurious estates, our dedicated team guides you through every
+                    step of the journey, ensuring your dream home becomes a reality</p>
+               <ul class="flex flex-col gap-4 text-(--body)">
+                    <li class="flex flex-col gap-1"> <strong class="text-4xl" >8K+</strong> <span class="text-[14px] font-medium" >Houses Available</span> </li>
+                    <li class="flex flex-col gap-1" > <strong class="text-4xl" >6K+</strong> <span class="text-[14px] font-medium" >Houses Sold</span> </li>
+                    <li class="flex flex-col gap-1" > <strong class="text-4xl" >2K+</strong> <span class="text-[14px] font-medium" >Trusted Agents</span> </li>
+               </ul>
+          </div>
+     </section>
+     <style type="text/tailwindcss">
+          @layer components {
+  .btn {
+    @apply px-6 py-3 rounded-lg font-semibold ;
+  }
+}
+     @layer base {
+  p {
+    @apply text-[12px] text-(--body) font-bold leading-[1.5] md:text-[16px];
+  }
   
-          <section class="" id="section-hero">
-               <div class="hero">
-                    <div>
-                         <h1 class="text-[20px] font-bold font-Montserrat leading-[1.1]"> Find Your Dream Home </h1>
-                         <p class=""> Explore our curated selection of exquisite properties meticulously tailored to
-                              your unique
-                              dream home vision </p>
-                         <button class="btn"> Submit</button>
-                    </div>
-                    <div>
-                         <img src="assets/hero.png" alt="Modern white house with large windows">
-                    </div>
-               </div>
-               <form class="b">
-                    <div>
-                         <label for="location">Location</label>
-                         <select id="location">
-                              <option> Hamburg </option>
-                              <option> München </option>
-                              <option> Köln </option>
-                         </select>
-                    </div>
-                    <div>
-                         <label for="type">Type</label>
-                         <select id="type">
-                              <option> Eigentumswohnungen </option>
-                              <option> Häuser kaufen </option>
-                         </select>
-                    </div>
-                    <div>
-                         <label for="price-range">Price Range</label>
-                         <select id="price-range">
-                              <option> bis 250.000 € </option>
-                              <option> 250.000 – 500.000 € </option>
-                              <option> 500.000 – 1 Mio. € </option>
-                         </select>
-                         <button class="btn"> Submit</button>
-                    </div>
-               </form>
-          </section>
-          <section>
-               <div>
-                    <img src="assets/about.png" alt="Modern two-story villa with a pool and garden at dusk">
-               </div>
-               <div>
-                    <h2>We Help You To Find Your Dream Home</h2>
-                    <p>From cozy cottages to luxurious estates, our dedicated team guides you through every
-                         step of the journey, ensuring your dream home becomes a reality</p>
-                    <ul>
-                         <li> <strong>8K+</strong> <span>Houses Available</span> </li>
-                         <li> <strong>6K+</strong> <span>Houses Sold</span> </li>
-                         <li> <strong>2K+</strong> <span>Trusted Agents</span> </li>
-                    </ul>
-               </div>
-          </section>
-
+h2 {
+    @apply text-[18px] font-bold leading-[1.1] text-(--body); 
+}
+}
      </body>
 
 </html>
